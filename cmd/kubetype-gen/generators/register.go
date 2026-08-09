@@ -100,8 +100,7 @@ func (g registerGenerator) Finalize(c *generator.Context, w io.Writer) error {
 	return sw.Error()
 }
 
-// isLowerCaseScheme checks if the kubetype is reflected as lower case in Kubernetes scheme.
-// This is a workaround as Dubbo CRDs should have CamelCase scheme in Kubernetes, e.g. `VirtualService` instead of `virtualservice`
+// isLowerCaseScheme checks whether a kubetype is reflected as lower case in the Kubernetes scheme.
 func isLowerCaseScheme(tags []string) bool {
 	for _, s := range tags {
 		if s == "kubetype-gen:lowerCaseScheme" {
