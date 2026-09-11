@@ -42,7 +42,7 @@ import (
 	"sigs.k8s.io/controller-tools/pkg/markers"
 	"sigs.k8s.io/yaml"
 
-	"github.com/kdubbo/tools/cmd/protoc-gen-crd/pkg/protomodel"
+	"github.com/dubml/tools/cmd/protoc-gen-crd/pkg/protomodel"
 )
 
 // Some special types with predefined schemas.

@@ -108,8 +108,8 @@ FROM scratch AS build_tools
 ARG VERSION
 
 # Labels used by Docker
-LABEL "org.apache.dubbo.repo"="https://github.com/apache/dubbo-kubernetes"
-LABEL "org.apache.dubbo.version"="${VERSION}"
+LABEL "org.opencontainers.image.source"="https://github.com/dubml/tools"
+LABEL "org.opencontainers.image.version"="${VERSION}"
 
 # General
 ENV HOME=/home

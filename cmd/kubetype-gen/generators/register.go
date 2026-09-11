@@ -26,7 +26,7 @@ import (
 	"k8s.io/gengo/namer"
 	"k8s.io/gengo/types"
 
-	"github.com/kdubbo/tools/cmd/kubetype-gen/metadata"
+	"github.com/dubml/tools/cmd/kubetype-gen/metadata"
 )
 
 type registerGenerator struct {

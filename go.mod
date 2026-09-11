@@ -1,4 +1,4 @@
-module github.com/kdubbo/tools
+module github.com/dubml/tools
 
 go 1.25.0
 

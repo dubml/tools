@@ -22,8 +22,8 @@ import (
 
 	plugin "github.com/golang/protobuf/protoc-gen-go/plugin"
 
-	"github.com/kdubbo/tools/cmd/protoc-gen-crd/pkg/protocgen"
-	"github.com/kdubbo/tools/cmd/protoc-gen-crd/pkg/protomodel"
+	"github.com/dubml/tools/cmd/protoc-gen-crd/pkg/protocgen"
+	"github.com/dubml/tools/cmd/protoc-gen-crd/pkg/protomodel"
 )
 
 // Breaks the comma-separated list of key=value pairs
